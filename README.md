@@ -1,4 +1,4 @@
-# Joshua Thweny
+# Josh Thweny
 
 Independent security researcher in Chester, UK. I work on reverse engineering, vulnerability research and the security of AI tooling: coding agents, MCP servers, and the apps people build with them.
 
@@ -47,9 +47,9 @@ A Mac desktop app for [OpenClaw](https://openclaw.ai). You type at the bottom of
 
 | Project | What it is |
 |---|---|
-| [krillmind](https://github.com/jthweny/krillmind) | Desktop app for the OpenClaw coding agent |
-| [Crawl]([https://github.com/jthweny/crawl-app) | IOS app maker for your phone |
-| [bruteforce-spec] (https://github.com/jthweny/bruteforce-spec) | For the people who spare no cost - force compute amazing 1-shot projects |
+| [**krillmind**](https://github.com/jthweny/krillmind) | Desktop app for the OpenClaw coding agent |
+| [**crawl**](https://apps.apple.com/us/app/crawl/id431946352) | iOS app maker that runs on your phone · [App Store](https://apps.apple.com/us/app/crawl/id431946352) |
+| [**bruteforce-spec**](https://github.com/jthweny/bruteforce-spec) | For people who spare no cost: force compute into amazing one-shot projects |
 
 ---
 
