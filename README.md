@@ -48,8 +48,8 @@ A Mac desktop app for [OpenClaw](https://openclaw.ai). You type at the bottom of
 | Project | What it is |
 |---|---|
 | [krillmind](https://github.com/jthweny/krillmind) | Desktop app for the OpenClaw coding agent |
-| [repo-name](https://github.com/jthweny/repo-name) | One-line description |
-| [repo-name](https://github.com/jthweny/repo-name) | One-line description |
+| [Crawl]([https://github.com/jthweny/crawl-app) | https://apps.apple.com/us/app/crawl-ai - IOS app maker for your phone |
+| [bruteforce-spec] (https://github.com/jthweny/bruteforce-spec) | For the people who spare no cost - force compute amazing 1-shot projects |
 
 ---
 
